@@ -13,15 +13,15 @@ No servers, no credentials, no dependencies. Python stdlib + cron + git as the s
 ## Latest
 
 <!-- pulse:start -->
-_Last run: 2026-12-11 06:44 UTC_
+_Last run: 2026-12-12 06:41 UTC_
 
 | Index | Session date | Close | Change |
 |---|---|---|---|
-| S&P 500 | 2026-12-10 | 7046.57 | 🔻 -2.91% |
-| Nasdaq Composite | 2026-12-10 | 23334.34 | 🔻 -3.03% |
-| Dow Jones | 2026-12-10 | 49148.59 | 🔻 -3.13% |
-| VIX | 2026-12-10 | 26.23 | 🔺 +26.53% |
-| 10-Year Treasury Yield | 2026-12-10 | 4.93 | 🔻 -0.14% |
+| S&P 500 | 2026-12-11 | 7066.17 | 🔺 +0.28% |
+| Nasdaq Composite | 2026-12-11 | 23587.96 | 🔺 +1.09% |
+| Dow Jones | 2026-12-11 | 48993.88 | 🔻 -0.31% |
+| VIX | 2026-12-11 | 23.25 | 🔻 -11.36% |
+| 10-Year Treasury Yield | 2026-12-11 | 4.88 | 🔻 -0.99% |
 <!-- pulse:end -->
 
 ## Why this exists
